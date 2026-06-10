@@ -1,0 +1,32 @@
+[
+  {
+    "id": "stop_majestic_metro",
+    "name": "Majestic Metro Station",
+    "locationId": "loc1",
+    "coordinates": {"lat": 12.9756, "lng": 77.5728}
+  },
+  {
+    "id": "stop_majestic_bus",
+    "name": "Majestic Bus Stand",
+    "locationId": "loc1",
+    "coordinates": {"lat": 12.9772, "lng": 77.5721}
+  },
+  {
+    "id": "stop_silk_board",
+    "name": "Silk Board Junction",
+    "locationId": null,
+    "coordinates": {"lat": 12.9176, "lng": 77.6235}
+  },
+  {
+    "id": "stop_ecity_bus",
+    "name": "Electronic City Bus Depot",
+    "locationId": "loc2",
+    "coordinates": {"lat": 12.8399, "lng": 77.6770}
+  },
+  {
+    "id": "stop_tech_park_gate",
+    "name": "Tech Park Main Gate",
+    "locationId": "loc2",
+    "coordinates": {"lat": 12.8420, "lng": 77.6790}
+  }
+]

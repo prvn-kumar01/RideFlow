@@ -1,0 +1,17 @@
+[
+  {
+    "id": "loc1",
+    "name": "Central Railway Station (Majestic)",
+    "type": "Transit Hub"
+  },
+  {
+    "id": "loc2",
+    "name": "Tech Park (Electronic City)",
+    "type": "Workplace"
+  },
+  {
+    "id": "loc3",
+    "name": "Kempegowda International Airport",
+    "type": "Airport"
+  }
+]

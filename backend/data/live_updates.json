@@ -1,0 +1,32 @@
+[
+  {
+    "time_offset_secs": 0,
+    "message": "Journey started. Head to your first transit stop.",
+    "status": "In Progress"
+  },
+  {
+    "time_offset_secs": 5,
+    "message": "Metro arriving in 2 minutes. Platform 1.",
+    "status": "In Progress"
+  },
+  {
+    "time_offset_secs": 10,
+    "message": "Boarded Metro. Next stop: Silk Board.",
+    "status": "In Progress"
+  },
+  {
+    "time_offset_secs": 15,
+    "message": "Alighted at Silk Board. Walk to Bus Stop.",
+    "status": "In Progress"
+  },
+  {
+    "time_offset_secs": 20,
+    "message": "Bus 356C arriving in 5 mins.",
+    "status": "In Progress"
+  },
+  {
+    "time_offset_secs": 25,
+    "message": "Arrived at Electronic City. Journey Complete!",
+    "status": "Completed"
+  }
+]

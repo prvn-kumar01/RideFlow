@@ -1,0 +1,19 @@
+[
+  {
+    "stop_id": "stop_ecity_bus",
+    "available_modes": [
+      {
+        "mode": "Auto",
+        "eta_mins": 3,
+        "base_fare": 30,
+        "per_km_rate": 15
+      },
+      {
+        "mode": "Cab",
+        "eta_mins": 7,
+        "base_fare": 80,
+        "per_km_rate": 20
+      }
+    ]
+  }
+]

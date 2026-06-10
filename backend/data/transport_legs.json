@@ -1,0 +1,80 @@
+[
+  {
+    "id": "leg_m1",
+    "from_stop": "stop_majestic_metro",
+    "to_stop": "stop_silk_board",
+    "mode": "Metro",
+    "duration": 30,
+    "fare": 40,
+    "distance": 15,
+    "walking_distance": 0,
+    "reliability_score": 9,
+    "carbon_score": 1,
+    "safety_score": 9
+  },
+  {
+    "id": "leg_b1",
+    "from_stop": "stop_silk_board",
+    "to_stop": "stop_ecity_bus",
+    "mode": "Bus",
+    "duration": 25,
+    "fare": 15,
+    "distance": 8,
+    "walking_distance": 0,
+    "reliability_score": 6,
+    "carbon_score": 3,
+    "safety_score": 7
+  },
+  {
+    "id": "leg_b2",
+    "from_stop": "stop_majestic_bus",
+    "to_stop": "stop_ecity_bus",
+    "mode": "Bus",
+    "duration": 65,
+    "fare": 25,
+    "distance": 22,
+    "walking_distance": 0,
+    "reliability_score": 5,
+    "carbon_score": 3,
+    "safety_score": 7
+  },
+  {
+    "id": "leg_c1",
+    "from_stop": "stop_majestic_bus",
+    "to_stop": "stop_tech_park_gate",
+    "mode": "Cab",
+    "duration": 50,
+    "fare": 450,
+    "distance": 23,
+    "walking_distance": 0,
+    "reliability_score": 8,
+    "carbon_score": 8,
+    "safety_score": 8
+  },
+  {
+    "id": "leg_w1",
+    "from_stop": "stop_ecity_bus",
+    "to_stop": "stop_tech_park_gate",
+    "mode": "Walking",
+    "duration": 10,
+    "fare": 0,
+    "distance": 0.8,
+    "walking_distance": 0.8,
+    "reliability_score": 10,
+    "carbon_score": 0,
+    "safety_score": 6
+  },
+  {
+    "id": "leg_a1",
+    "from_stop": "stop_ecity_bus",
+    "to_stop": "stop_tech_park_gate",
+    "mode": "Auto",
+    "duration": 4,
+    "fare": 40,
+    "distance": 0.8,
+    "walking_distance": 0,
+    "reliability_score": 7,
+    "carbon_score": 5,
+    "safety_score": 6
+  }
+]
